@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Élégance | Alta Gastronomia</title>
+    <meta
+      name="description"
+      content="Maison Élégance oferece uma experiência gastronômica premium com atmosfera sofisticada, cardápio refinado e reservas exclusivas."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="header" id="topo">
+        <nav class="navbar container" aria-label="Navegação principal">
+          <a class="brand" href="#hero" aria-label="Maison Élégance, ir para o início">
+            <span class="brand-mark">ME</span>
+            <span class="brand-text">Maison Élégance</span>
+          </a>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+            aria-label="Abrir menu"
+          >
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-menu" id="nav-menu">
+            <a href="#sobre">Sobre</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#reservas">Reservas</a>
+            <a href="#galeria">Galeria</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="hero">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container reveal">
+            <p class="eyebrow">Alta gastronomia contemporânea</p>
+            <h1>Uma noite rara, desenhada em cada detalhe.</h1>
+            <p class="hero-copy">
+              O Maison Élégance transforma ingredientes nobres, serviço impecável e
+              atmosfera intimista em uma experiência memorável.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#reservas">Reservar mesa</a>
+              <a class="button button-secondary" href="#cardapio">Explorar menu</a>
+            </div>
+          </div>
+          <a class="scroll-indicator" href="#sobre" aria-label="Rolar para a seção Sobre">
+            <span></span>
+          </a>
+        </section>
+
+        <section class="section about" id="sobre">
+          <div class="container two-column">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Sobre</p>
+              <h2>Elegância atemporal em uma experiência cuidadosamente curada.</h2>
+            </div>
+            <div class="about-content reveal">
+              <p>
+                No Maison Élégance, cada elemento foi pensado para celebrar o prazer de
+                receber bem. O ambiente combina luz suave, materiais nobres e uma cozinha
+                autoral que respeita a sazonalidade e valoriza a precisão técnica.
+              </p>
+              <p>
+                Ideal para encontros especiais, jantares executivos e celebrações discretas,
+                o restaurante oferece um percurso sensorial marcado por sofisticação,
+                exclusividade e serenidade.
+              </p>
+              <div class="about-highlights">
+                <article>
+                  <strong>Chef's Table</strong>
+                  <span>Experiência intimista com menu degustação exclusivo.</span>
+                </article>
+                <article>
+                  <strong>Carta de Vinhos</strong>
+                  <span>Rótulos selecionados para harmonizações precisas.</span>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section menu-section" id="cardapio">
+          <div class="container">
+            <div class="section-heading centered reveal">
+              <p class="eyebrow">Cardápio</p>
+              <h2>Seleções refinadas com equilíbrio, leveza e profundidade.</h2>
+            </div>
+
+            <div class="menu-grid">
+              <article class="menu-card reveal">
+                <span class="menu-tag">Entradas</span>
+                <h3>Vieiras Seladas</h3>
+                <p>Creme de couve-flor tostada, beurre blanc cítrico e óleo de ervas.</p>
+              </article>
+
+              <article class="menu-card reveal">
+                <span class="menu-tag">Principal</span>
+                <h3>Filet Rossini</h3>
+                <p>Medalhão ao ponto, foie gras, redução de vinho do Porto e trufas.</p>
+              </article>
+
+              <article class="menu-card reveal">
+                <span class="menu-tag">Mar</span>
+                <h3>Robalo Confit</h3>
+                <p>Texturas de alcachofra, velouté de champagne e vegetais baby.</p>
+              </article>
+
+              <article class="menu-card reveal">
+                <span class="menu-tag">Sobremesa</span>
+                <h3>Ópera Maison</h3>
+                <p>Camadas delicadas de café, chocolate intenso e creme de baunilha.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reservation-section" id="reservas">
+          <div class="container reservation-layout">
+            <div class="reservation-copy reveal">
+              <p class="eyebrow">Reservas</p>
+              <h2>Reserve sua experiência com poucos detalhes.</h2>
+              <p>
+                Atendimento intimista, número limitado de mesas e serviço pensado para
+                ocasiões que merecem atenção absoluta.
+              </p>
+              <ul class="reservation-list">
+                <li>Ambiente sofisticado e silencioso</li>
+                <li>Horários selecionados para melhor experiência</li>
+                <li>Confirmação simulada imediata</li>
+              </ul>
+            </div>
+
+            <form class="reservation-form reveal" id="reservation-form">
+              <div class="form-group">
+                <label for="name">Nome</label>
+                <input id="name" name="name" type="text" placeholder="Seu nome" required />
+              </div>
+
+              <div class="form-group">
+                <label for="date">Data</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+
+              <div class="form-group">
+                <label for="time">Horário</label>
+                <input id="time" name="time" type="time" required />
+              </div>
+
+              <div class="form-group">
+                <label for="people">Quantidade de pessoas</label>
+                <input
+                  id="people"
+                  name="people"
+                  type="number"
+                  min="1"
+                  placeholder="Ex.: 2"
+                  required
+                />
+              </div>
+
+              <button class="button button-primary button-block" type="submit">
+                Solicitar reserva
+              </button>
+
+              <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+
+        <section class="section gallery-section" id="galeria">
+          <div class="container">
+            <div class="section-heading centered reveal">
+              <p class="eyebrow">Galeria</p>
+              <h2>Atmosfera, textura e luz em perfeita harmonia.</h2>
+            </div>
+
+            <div class="gallery-grid">
+              <figure class="gallery-item reveal">
+                <img
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80"
+                  alt="Salão sofisticado com iluminação baixa e mesas elegantes"
+                />
+              </figure>
+              <figure class="gallery-item reveal">
+                <img
+                  src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80"
+                  alt="Detalhes de mesa posta com taças e louças refinadas"
+                />
+              </figure>
+              <figure class="gallery-item reveal">
+                <img
+                  src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80"
+                  alt="Ambiente interno de restaurante premium com decoração elegante"
+                />
+              </figure>
+              <figure class="gallery-item reveal">
+                <img
+                  src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1000&q=80"
+                  alt="Espaço reservado do restaurante com atmosfera intimista"
+                />
+              </figure>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-content">
+          <div>
+            <p class="footer-brand">Maison Élégance</p>
+            <p>Alta gastronomia, sofisticação e presença em cada serviço.</p>
+          </div>
+          <a href="#hero" class="footer-link">Voltar ao topo</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
